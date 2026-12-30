@@ -1,0 +1,6 @@
+{
+  "name": "Morrow",
+  "description": "Architectural home, desk hardware, lighting, and acoustic objects e-commerce platform with JWT auth, UPI/Card/COD checkout, admin inventory management, and AI-powered product recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
